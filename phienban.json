@@ -1,11 +1,11 @@
 {
- "v": "2.8",
+ "v": "2.8.1",
  "ngay": "01/01/2027",
  "moi": [
   "Bách khoa có thêm 5 mục: danh nhân, chiến thắng lịch sử, ngày truyền thống các ngành, tỷ phú đô la, 100 doanh nghiệp lớn nhất",
   "Tìm một lần trong toàn bộ bách khoa",
   "Đặt nhắc hằng năm cho ngày truyền thống của ngành bạn"
  ],
- "apk": "tai/Lich-Ta-2.8.apk",
- "sha256": "1dd5abe47dae43e75b85a38a146750b5afd33608dbb99e9866120fe92eb17027"
+ "apk": "tai/Lich-Ta-2.8.1.apk",
+ "sha256": "6cc305c2420eb7e743aa560ad0fc2dc25eb35057ed64767f7779d61dd3ee6d05"
 }
