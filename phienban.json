@@ -1,11 +1,9 @@
 {
- "v": "2.6",
+ "v": "2.7.1",
  "ngay": "01/01/2027",
  "moi": [
-  "Góp ý cho tác giả qua Zalo, có gợi ý theo 9 nhóm chủ đề",
-  "Thêm nút nhắn Zalo ở phần Liên hệ",
-  "Lời mời cài đặt chỉ còn một link trang web, bỏ link Google Drive"
+  "Bản đầu tiên cài bằng tính năng tự cập nhật. Thấy dòng này là máy bạn đã tự cập nhật được"
  ],
- "apk": "tai/Lich-Ta-2.6.apk",
- "sha256": "54b88db318288c9878b2b99fee6a6467db69f83ad20facffe187dd9c9f8ce729"
+ "apk": "tai/Lich-Ta-2.7.1.apk",
+ "sha256": "79bc9aca4e05888244c56133de82a6718ba187bf832877483d3cea8d88b42701"
 }
