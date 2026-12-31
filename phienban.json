@@ -1,9 +1,10 @@
 {
- "v": "2.7.1",
+ "v": "2.7.2",
  "ngay": "01/01/2027",
  "moi": [
-  "Bản đầu tiên cài bằng tính năng tự cập nhật. Thấy dòng này là máy bạn đã tự cập nhật được"
+  "Máy bạn đã tự cập nhật thành công",
+  "Sửa lỗi không tự lên bản mới khi hộp thông báo đang mở"
  ],
- "apk": "tai/Lich-Ta-2.7.1.apk",
- "sha256": "79bc9aca4e05888244c56133de82a6718ba187bf832877483d3cea8d88b42701"
+ "apk": "tai/Lich-Ta-2.7.2.apk",
+ "sha256": "d8098ec904b630cc70356ddfa73ae1bcaaeab4c7ca863df2b95218b101172bc8"
 }
