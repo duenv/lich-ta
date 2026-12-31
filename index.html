@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Cài đặt Lịch Ta</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Tải và cài Lịch Ta của NGUYEN GIA GROUP cho Android và iPhone.">
+<meta property="og:title" content="Cài đặt Lịch Ta"><meta property="og:description" content="Lịch âm dương đến 2150, ngày tốt xấu, tử vi, la bàn. Bản thử nghiệm nội bộ.">
+<meta property="og:image" content="https://duenv.github.io/lich-ta/app/icon-512.png"><meta property="og:url" content="https://duenv.github.io/lich-ta/"><link rel="icon" href="app/icon.png"><link rel="stylesheet" href="app/fonts/f.css">
+<style>
+*{box-sizing:border-box}body{margin:0;font:17px/1.55 'Be Vietnam Pro',system-ui,sans-serif;color:#14171c;background:#fff}
+header{background:#123a7c;color:#fff;text-align:center;padding:36px 20px 40px}header img{width:124px;height:124px;display:block;margin:0 auto 16px}h1{font-size:34px;line-height:1.1;margin:0 0 8px;font-weight:800}header p{margin:0 auto;max-width:36ch}
+.tn{display:inline-block;background:#ffe08a;color:#4a2c00;border-radius:6px;padding:4px 12px;font-size:15px;font-weight:600;margin-top:16px}
+main{max-width:640px;margin:auto;padding:24px 20px 40px}.btn{display:block;text-align:center;background:#255ca8;color:#fff;text-decoration:none;font-weight:700;font-size:19px;border-radius:12px;padding:16px}
+.seg{display:grid;grid-template-columns:1fr 1fr;background:#eef6fc;border-radius:10px;padding:4px;margin-bottom:22px}.seg button{font:inherit;font-weight:600;border:0;background:none;border-radius:8px;min-height:48px;color:inherit;cursor:pointer}.seg [aria-pressed=true]{background:#255ca8;color:#fff}
+ol{padding-left:26px;margin:22px 0;display:grid;gap:14px}h2{font-size:22px;margin:34px 0 10px}.luu{background:#fff3cf;border-radius:12px;padding:14px 16px;margin:0 0 20px}.nho{font-size:15px;color:#5d6570;overflow-wrap:anywhere}
+.ic{display:inline-block;vertical-align:-6px;width:24px;height:24px;fill:none;stroke:#1f5fc4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}a{color:#1f5fc4}footer{border-top:1px solid #d9dfe6;text-align:center;padding:24px 20px 40px;font-size:15px}:focus-visible{outline:3px solid #ffcd38;outline-offset:2px}[hidden]{display:none!important}
+.caih{list-style:none;margin:22px 0;padding:0;gap:22px}.caih li{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center}.caih svg{width:132px;height:auto;display:block}.caih .sb{display:block;color:#1f5fc4;margin-bottom:4px}.caih p{margin:0}
+</style></head><body>
+<header><img src="app/icon.png" alt="Logo chữ N của NGUYEN GIA GROUP"><h1>Lịch Ta</h1><p>Lịch âm dương đến 2150, ngày tốt xấu, tử vi, la bàn phong thủy</p><span class="tn">Thử nghiệm nội bộ, chỉ để tham khảo</span></header>
+<main>
+<p class="luu"><b>Đang mở trong Zalo hoặc Facebook?</b> Hãy bấm nút menu (••• hoặc ⋮) rồi chọn mở bằng trình duyệt: Safari trên iPhone, Chrome trên Android.</p>
+<div class="seg"><button id="ba" aria-pressed="true">Android</button><button id="bi" aria-pressed="false">iPhone, iPad</button></div>
+<section id="a"><a class="btn" href="tai/Lich-Ta-2.5.apk" download>Tải cho Android</a><p class="nho">Phiên bản 2.5, 0,6 MB, cho Android 8 trở lên.</p><p>Không tải được? <a href="https://drive.google.com/drive/folders/1OfYmwWVXoJo-ZfmWQTN2Ioxisore2wyM">Tải từ Google Drive</a>, chọn file đuôi .apk có số lớn nhất.</p>
+<div id="ca"></div>
+<h2>Đã có bản cũ</h2><p>Tải bản mới rồi cài đè. Đừng gỡ bản cũ, vì gỡ app là mất dữ liệu trên máy.</p>
+<h2>Kiểm tra file</h2><p class="nho">SHA-256: 26ced3e724d481c92850a8060d0ed22f1b54ad10a62001d31e64d6a6d595142a</p></section>
+<section id="i" hidden><a class="btn" href="app/">Mở Lịch Ta</a><p class="nho">Cần mở bằng Safari, iOS 16.4 trở lên.</p>
+<div id="ci"></div>
+<h2>Để không mất dữ liệu</h2><p>Chỉ nhập thông tin khi đã mở <b>từ biểu tượng ở màn hình chính</b>. Safari, tab riêng tư, Zalo và Facebook giữ dữ liệu riêng hoặc xóa khi thoát.</p><p>Đang phải nhập lại mỗi lần mở? Đừng mở từ link trong Zalo nữa, hãy làm các bước trên rồi luôn mở từ biểu tượng.</p>
+<h2>Khác bản Android</h2><p>Bản iPhone dùng được lịch, ngày tốt, tử vi, tư vấn và la bàn, cả khi không có mạng. Bản này chưa có widget và thông báo nhắc việc.</p></section>
+</main>
+<footer><b>NGUYEN GIA GROUP</b><br>Tác giả Due Nguyen<br>Di động <a href="tel:0876887333">0876 887 333</a></footer>
+<script src="app/minhhoa.js"></script>
+<script>ca.innerHTML=MinhHoa.cai("a");ci.innerHTML=MinhHoa.cai("i")</script>
+<script>
+{const $=i=>document.getElementById(i),ios=/iPhone|iPad|iPod/.test(navigator.platform)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+const chon=i=>{$('a').hidden=i;$('i').hidden=!i;$('ba').setAttribute('aria-pressed',!i);$('bi').setAttribute('aria-pressed',i)};$('ba').onclick=()=>chon(false);$('bi').onclick=()=>chon(true);chon(ios)}
+</script></body></html>
