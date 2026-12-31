@@ -1,10 +1,11 @@
 {
- "v": "2.7.2",
+ "v": "2.8",
  "ngay": "01/01/2027",
  "moi": [
-  "Máy bạn đã tự cập nhật thành công",
-  "Sửa lỗi không tự lên bản mới khi hộp thông báo đang mở"
+  "Bách khoa có thêm 5 mục: danh nhân, chiến thắng lịch sử, ngày truyền thống các ngành, tỷ phú đô la, 100 doanh nghiệp lớn nhất",
+  "Tìm một lần trong toàn bộ bách khoa",
+  "Đặt nhắc hằng năm cho ngày truyền thống của ngành bạn"
  ],
- "apk": "tai/Lich-Ta-2.7.2.apk",
- "sha256": "d8098ec904b630cc70356ddfa73ae1bcaaeab4c7ca863df2b95218b101172bc8"
+ "apk": "tai/Lich-Ta-2.8.apk",
+ "sha256": "1dd5abe47dae43e75b85a38a146750b5afd33608dbb99e9866120fe92eb17027"
 }
