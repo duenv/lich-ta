@@ -111,7 +111,7 @@
     ['Kéo xuống, chọn <b>Thêm vào MH chính</b>. Chưa thấy thì bấm <b>Thêm</b> hoặc <b>Xem thêm</b>.', () => may(r(7, 7, 146, 266, '#9aa4b1', 15) + p('M7,74q0,-14 14,-14H139q14,0 14,14V258a15,15 0 0 1 -15,15H22a15,15 0 0 1 -15,-15Z', '#f2f3f6') + icN(18, 72, 24) + T(50, 88, 'Lịch Ta', 11, '#14171c', D) + r(15, 108, 130, 120, '#fff', 10) + ['Sao chép', 'Thêm vào Dấu trang', 'Tìm trên trang'].map((t, i) => T(24, [127, 157, 217][i], t, 9.500)).join('') + n('M15,138H145M15,168H145M15,198H145', '#e3e7ec', 1) + r(15, 168, 130, 30, '#fff3cf') + T(24, 187, 'Thêm vào MH chính', 9.500, '#14171c', D) + cong(134, 183)) + tay(120, 196)],
     ['Giữ bật <b>Mở dưới dạng ứng dụng web</b> nếu có, rồi bấm <b>Thêm</b>.', () => may(r(7, 22, 146, 30, '#f4f5f7') + T(17, 41, 'Hủy', 10, '#1f5fc4') + T(80, 41, 'MH chính', 10, '#14171c', G + ' ' + D) + T(143, 41, 'Thêm', 10, '#1f5fc4', 'text-anchor="end" ' + D) + r(15, 66, 130, 44, '#eef6fc', 10) + icN(23, 73, 30) + T(62, 92, 'Lịch Ta', 11, '#14171c', D) + r(15, 122, 130, 40, '#eef6fc', 10) + T(23, 139, 'Mở dưới dạng', 9) + T(23, 152, 'ứng dụng web', 9) + r(108, 133, 30, 18, '#34a853', 9) + '<circle cx="129" cy="142" r="7" fill="#fff"/>') + tay(136, 58)],
     ['Thoát Safari, mở <b>Lịch Ta từ màn hình chính</b> rồi mới nhập thông tin. Từ đó luôn mở bằng biểu tượng này.', () => may(manChinh())]] };
-  const cai = (k, tu = 0) => `<ol class="caih">${CAI[k].slice(tu).map((b, i) => `<li><svg viewBox="0 0 160 280" role="img" aria-label="Minh họa bước ${i + 1}">${b[1]()}</svg><p><b class="sb">Bước ${i + 1}</b>${b[0]}</p></li>`).join('')}</ol>`;
+  const cai = (k, tu = 0) => `<ol class="caih">${CAI[k].slice(tu).map((b, i) => `<li><svg viewBox="0 0 160 280" role="img" aria-label="Minh họa bước ${i + 1}">${b[1]()}</svg><p><b class="sb">Bước ${i + 1}</b><span>${b[0]}</span></p></li>`).join('')}</ol>`;
   g.MinhHoa = { mam, chuThich, buoc, BUOCT, banTho, cai, canh, CANH, V };
 })(window);
 
@@ -125,5 +125,6 @@ window.MinhHoa.TOMTAT = [
   ['Bách khoa Việt Nam', '54 dân tộc, 34 tỉnh thành, danh nhân, chiến thắng lịch sử, ngày truyền thống, 100 doanh nghiệp lớn.'],
   ['Sự kiện gia đình', 'Ghi ngày giỗ, sinh nhật, ghi chú. Nói để tạo sự kiện, mời người nhà qua Google Lịch.'],
   ['Giao diện Tết', 'Chọn giao diện Tết Dương lịch hoặc Tết Âm lịch.'],
+  ['Sáu ngôn ngữ', 'Giao diện tiếng Việt, Anh, Trung, Hàn, Pháp, Nhật.'],
   ['Widget và nhắc việc', 'Xem lịch ngay trên màn hình chính, có thông báo nhắc ngày quan trọng.', 1]
 ];

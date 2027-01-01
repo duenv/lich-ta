@@ -1,10 +1,11 @@
 {
- "v": "2.8.2",
+ "v": "2.9",
  "ngay": "01/01/2027",
  "moi": [
-  "Lời mời cài đặt nêu đủ các việc app làm được, có tác giả và nhà sản xuất",
-  "Trang Giới thiệu phần mềm có phần tóm tắt tính năng"
+  "Chọn một trong sáu ngôn ngữ: Việt, Anh, Trung, Hàn, Pháp, Nhật",
+  "Chọn ngôn ngữ ngay khi mở lần đầu, đổi lại trong Cài đặt",
+  "Liên hệ và góp ý thêm qua Telegram, KakaoTalk"
  ],
- "apk": "tai/Lich-Ta-2.8.2.apk",
- "sha256": "19a051c9260ca0a97565c8d5be8bcb8a7b619b736e43edc6f9dbcfca56c7cbc7"
+ "apk": "tai/Lich-Ta-2.9.apk",
+ "sha256": "e09e1f6f2ad20d23ffa14dd2335689c850a5be6c2f4b4568b94e768a68294c97"
 }
