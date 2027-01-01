@@ -11,7 +11,7 @@ R(/^Căn cứ: (.+?)\.?$/, (m, I, c) => { const q = m[1].split('; ').map(s => { 
 R(/^Cách cục nhận ra \((\d+)\)$/, (m, I) => M(I, 'Patterns found', '识别的格局', '찾은 격국', 'Configurations repérées', '見つかった格局') + ` (${m[1]})`);
 R(/^(.+) tại Mệnh$/, (m, I, c) => { const x = ten(m[1], I, c); return M(I, `${x} in the Mệnh palace`, `${x}在命宫`, `명궁의 ${x}`, `${x} au palais Mệnh`, `命宮に${x}`); });
 R(/^Tuần Triệt$/, (m, I) => M(I, 'Tuần Triệt', '旬截', '순절', 'Tuần Triệt', '旬截'));
-R(/^Cung (.+?)(, có Thân)?$/, (m, I, c) => { const x = ten(m[1], I, c); return M(I, x + ' palace', x + '宫', x + '궁', 'Palais ' + x, x + '宮').replace(/宫宫|宮宮|궁궁/, y => y[0]) + (m[2] ? M(I, ', with Thân', '，身宫同在', ', 신궁 포함', ', avec Thân', '、身宮あり') : ''); });
+R(/^Cung (?!phi)([^:]+?)(, có Thân)?$/, (m, I, c) => { const x = ten(m[1], I, c); return M(I, x + ' palace', x + '宫', x + '궁', 'Palais ' + x, x + '宮').replace(/宫宫|宮宮|궁궁/, y => y[0]) + (m[2] ? M(I, ', with Thân', '，身宫同在', ', 신궁 포함', ', avec Thân', '、身宮あり') : ''); });
 R(/^(.+) ·Thân$/, (m, I, c) => ten(m[1], I, c) + M(I, ' ·Thân', '·身', '·신', ' ·Thân', '·身'));
 R(/^Nói về (.+)$/, (m, I, c) => { const x = c(m[1]); return x && M(I, 'About ', '关于', '주제: ', 'Sujet : ', 'テーマ：') + x; });
 R(/^(.+) \(([^()]+)\)$/, (m, I, c) => { const b = T('Sinh Khí|Thiên Y|Diên Niên|Phục Vị|Họa Hại|Lục Sát|Ngũ Quỷ|Tuyệt Mệnh').includes(m[2]) || / Bạch$| Hắc$| Bích$| Lục$| Hoàng$| Xích$| Tử$/.test(m[2]), a = b && DIR[m[1]] ? d(m[1], I) : c(m[1]), e = c(m[2]); return a && e && a + (vi(I) || I === 2 ? ` (${e})` : `（${e}）`); });

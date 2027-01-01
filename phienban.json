@@ -1,9 +1,9 @@
 {
- "v": "2.9.3",
+ "v": "2.9.4",
  "ngay": "01/01/2027",
  "moi": [
-  "Dịch trọn 19 bài văn khấn sang 5 ngôn ngữ, đổi qua lại với lời tiếng Việt"
+  "Dịch nốt các hộp cập nhật, la bàn, báo lỗi và thông báo ngắn"
  ],
- "apk": "tai/Lich-Ta-2.9.3.apk",
- "sha256": "d19ddd421cfdbd1702a1a3d54d3be0b30422dfc5fea796d02675800b79fc5a47"
+ "apk": "tai/Lich-Ta-2.9.4.apk",
+ "sha256": "b3b1a4dc63649786781346c2a5e8337f13570ef990c559f544b6b4f2967e7a30"
 }
