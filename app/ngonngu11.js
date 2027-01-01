@@ -81,7 +81,8 @@ R(/^Ngày (\d+)\/(\d+) dương lịch$/, (m, I) => M(I, `Solar ${m[1]}/${m[2]}`,
 R(/^Đầu tháng (\d+) dương lịch$/, (m, I) => M(I, 'Early April (solar)', '公历4月初', '양력 4월 초', 'Début avril (solaire)', '新暦4月初め'));
 R(/^(Thực Thần|Trực .+)$/, () => null);
 const IMV = { huong: 0 }; void IMV;
-const D = `Tên nhà, ví dụ: Nhà ở Thuận An|House name, e.g. Home|房屋名称，如：我家|집 이름, 예: 우리 집|Nom, ex. : Maison|家の名前、例：自宅
+const D = `Đã chép văn khấn|Prayer copied|已复制祷文|기도문을 복사했습니다|Prière copiée|祈りの文をコピーしました
+Tên nhà, ví dụ: Nhà ở Thuận An|House name, e.g. Home|房屋名称，如：我家|집 이름, 예: 우리 집|Nom, ex. : Maison|家の名前、例：自宅
 Tranh minh họa mâm lễ|Illustration of the offering tray|供桌插图|제물상 그림|Illustration du plateau|供物膳の絵
 Sơ đồ bày bàn thờ|Altar layout|祭坛布置图|제단 배치도|Plan de l’autel|祭壇の配置図
 La kinh 24 sơn|Compass of # mountains|#山罗盘|#산 나경|Boussole des # montagnes|#山の羅盤
@@ -95,7 +96,8 @@ Ví dụ: Vingroup, ngân hàng|E.g. Vingroup, VPBank|例如：Vingroup、VPBank
 Ví dụ: ngân hàng, quân khu, 28/8|E.g. Navy, culture, $1/$2|例如：海军、文化、$1/$2|예: 해군, 문화, $1/$2|Ex. : Marine, culture, $1/$2|例：海軍、文化、$1/$2
 Ví dụ: ngân hàng, Đồng Nai, Viettel|E.g. Banking, steel, Viettel|例如：银行、钢铁、Viettel|예: 은행, 철강, Viettel|Ex. : Banque, acier, Viettel|例：銀行、鉄鋼、Viettel
 Ví dụ: thổ cẩm, Sơn La, cơm lam|E.g. Chăm, brocade, festival|例如：占族、织锦、节庆|예: 참, 축제|Ex. : Chăm, brocart, fête|例：チャム、祭り
-Văn khấn giữ nguyên tiếng Việt, có phần nghĩa ở dưới. Bài bách khoa là bản tóm tắt, bài gốc tiếng Việt nằm cuối trang.|Prayers stay in Vietnamese with their meaning below. Encyclopedia pages are summaries; the Vietnamese original is at the bottom.|祷文保留越南语，下方附大意。百科为摘要，越南语原文在页面底部。|기도문은 베트남어 그대로이며 아래에 뜻이 있습니다. 백과는 요약이고 베트남어 원문은 아래에 있습니다.|Les prières restent en vietnamien, avec le sens en dessous. L’encyclopédie est résumée ; l’original est en bas de page.|祈りの文はベトナム語のままで、下に意味があります。百科は要約で、原文はページ末にあります。
+Văn khấn có đủ bản dịch và bản tiếng Việt. Bài bách khoa là bản tóm tắt, bài gốc tiếng Việt nằm cuối trang.|Prayers come in full translation and in Vietnamese. Encyclopedia pages are summaries; the Vietnamese original is at the bottom.|祷文有完整译文和越南语原文。百科为摘要，越南语原文在页面底部。|기도문은 전체 번역과 베트남어 원문이 모두 있습니다. 백과는 요약이고 베트남어 원문은 아래에 있습니다.|Les prières existent en traduction complète et en vietnamien. L’encyclopédie est résumée ; l’original est en bas de page.|祈りの文は全訳とベトナム語の両方があります。百科は要約で、原文はページ末にあります。
+Dịch trọn 19 bài văn khấn sang 5 ngôn ngữ, đổi qua lại với lời tiếng Việt|All # prayers fully translated into # languages, switchable with Vietnamese|#篇祷文全文译成#种语言，可与越南语切换|기도문 #편을 #개 언어로 완역, 베트남어와 전환 가능|Les # prières traduites en entier en # langues, avec bascule vers le vietnamien|祈りの文#編を#言語に全訳、ベトナム語と切替可能
 Dịch đủ phần luận giải, tư vấn, phong thủy, ngày lễ, cúng lễ sang 5 ngôn ngữ|Readings, advice, feng shui, festivals and rites translated into # languages|命理解读、咨询、风水、节日、祭礼已译成#种语言|풀이, 상담, 풍수, 명절, 제례를 #개 언어로 번역|Interprétations, conseils, feng shui, fêtes et rites traduits en # langues|解説・相談・風水・祭日・儀礼を#言語に翻訳
 Bách khoa có bài tóm tắt theo ngôn ngữ đã chọn|Encyclopedia summaries in your language|百科按所选语言提供摘要|백과 요약을 선택한 언어로 제공|Encyclopédie résumée dans votre langue|百科の要約を選んだ言語で表示
 Widget và thông báo Android theo ngôn ngữ đã chọn|Android widgets and notifications follow your language|Android 小部件与通知跟随所选语言|안드로이드 위젯과 알림도 선택한 언어로|Widgets et notifications Android dans votre langue|Androidのウィジェットと通知も選んだ言語に

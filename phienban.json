@@ -1,11 +1,9 @@
 {
- "v": "2.9.2",
+ "v": "2.9.3",
  "ngay": "01/01/2027",
  "moi": [
-  "Dịch đủ phần luận giải, tư vấn, phong thủy, ngày lễ, cúng lễ sang 5 ngôn ngữ",
-  "Bách khoa có bài tóm tắt theo ngôn ngữ đã chọn",
-  "Widget và thông báo Android theo ngôn ngữ đã chọn"
+  "Dịch trọn 19 bài văn khấn sang 5 ngôn ngữ, đổi qua lại với lời tiếng Việt"
  ],
- "apk": "tai/Lich-Ta-2.9.2.apk",
- "sha256": "e5d3dc5f615aa4b5ac314c120fb7245abde531f9fe3bf143cbdd511431924b79"
+ "apk": "tai/Lich-Ta-2.9.3.apk",
+ "sha256": "d19ddd421cfdbd1702a1a3d54d3be0b30422dfc5fea796d02675800b79fc5a47"
 }
