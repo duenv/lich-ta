@@ -114,3 +114,16 @@
   const cai = (k, tu = 0) => `<ol class="caih">${CAI[k].slice(tu).map((b, i) => `<li><svg viewBox="0 0 160 280" role="img" aria-label="Minh họa bước ${i + 1}">${b[1]()}</svg><p><b class="sb">Bước ${i + 1}</b>${b[0]}</p></li>`).join('')}</ol>`;
   g.MinhHoa = { mam, chuThich, buoc, BUOCT, banTho, cai, canh, CANH, V };
 })(window);
+
+/* Tóm tắt những việc app làm được: dùng chung cho lời mời, trang Giới thiệu và trang cài đặt. Ô thứ ba bằng 1 là chỉ có trên Android. */
+window.MinhHoa.TOMTAT = [
+  ['Lịch âm dương đến 2150', 'Xem ngày, tháng, tiết khí, ngày lễ và đổi ngày âm dương.'],
+  ['Ngày giờ tốt xấu theo tuổi', 'Chấm điểm riêng theo ngày, tháng, năm, giờ sinh. Chọn ngày cưới, khai trương, động thổ.'],
+  ['Tử vi và vận hạn', 'Lá số 111 sao có luận giải, bát tự, vận hạn từng năm.'],
+  ['Phong thủy', 'La bàn, xem hướng nhà theo tuổi, tư vấn.'],
+  ['Cúng lễ, văn khấn', 'Mâm lễ có tranh, cách làm từng bước, bài khấn cho giỗ, rằm, Tết.'],
+  ['Bách khoa Việt Nam', '54 dân tộc, 34 tỉnh thành, danh nhân, chiến thắng lịch sử, ngày truyền thống, 100 doanh nghiệp lớn.'],
+  ['Sự kiện gia đình', 'Ghi ngày giỗ, sinh nhật, ghi chú. Nói để tạo sự kiện, mời người nhà qua Google Lịch.'],
+  ['Giao diện Tết', 'Chọn giao diện Tết Dương lịch hoặc Tết Âm lịch.'],
+  ['Widget và nhắc việc', 'Xem lịch ngay trên màn hình chính, có thông báo nhắc ngày quan trọng.', 1]
+];
