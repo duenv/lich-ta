@@ -1,11 +1,10 @@
 {
- "v": "2.9",
+ "v": "2.9.1",
  "ngay": "01/01/2027",
  "moi": [
-  "Chọn một trong sáu ngôn ngữ: Việt, Anh, Trung, Hàn, Pháp, Nhật",
-  "Chọn ngôn ngữ ngay khi mở lần đầu, đổi lại trong Cài đặt",
-  "Liên hệ và góp ý thêm qua Telegram, KakaoTalk"
+  "Android cài nhanh từ Chrome, không cần tải file, app tự cập nhật",
+  "Vẫn có bản đầy đủ cho Android với widget và nhắc việc"
  ],
- "apk": "tai/Lich-Ta-2.9.apk",
- "sha256": "e09e1f6f2ad20d23ffa14dd2335689c850a5be6c2f4b4568b94e768a68294c97"
+ "apk": "tai/Lich-Ta-2.9.1.apk",
+ "sha256": "f6d20fb2ca01026f7e8d8b6df695f5ff0a3542ab591c7a37068d2a9ab26e099c"
 }

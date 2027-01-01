@@ -13,6 +13,7 @@ ol{padding-left:26px;margin:22px 0;display:grid;gap:14px}h2{font-size:22px;margi
 .ic{display:inline-block;vertical-align:-6px;width:24px;height:24px;fill:none;stroke:#1f5fc4;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}a{color:#1f5fc4}footer{border-top:1px solid #d9dfe6;text-align:center;padding:24px 20px 40px;font-size:15px}:focus-visible{outline:3px solid #ffcd38;outline-offset:2px}[hidden]{display:none!important}
 .caih{list-style:none;margin:22px 0;padding:0;gap:22px}.caih li{display:grid;grid-template-columns:132px 1fr;gap:18px;align-items:center}.caih svg{width:132px;height:auto;display:block}.caih .sb{display:block;color:#1f5fc4;margin-bottom:4px}.caih p{margin:0}
 .nn{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 20px}.nn button{font:inherit;font-weight:600;min-height:46px;border:1px solid #d9dfe6;border-radius:10px;background:#fff;color:inherit;cursor:pointer;padding:4px}.nn [aria-pressed=true]{background:#255ca8;color:#fff}
+.phu{background:#eef6fc;color:#1f5fc4}summary{font-weight:600;color:#1f5fc4;padding:12px 0;cursor:pointer}
 .lam{list-style:none;padding:0;margin:0;display:grid;gap:14px}
 </style></head><body>
 <header><img src="app/icon.png" alt="Logo chữ N của NGUYEN GIA GROUP"><h1>Lịch Ta</h1><p>Lịch âm dương, ngày tốt xấu theo tuổi, tử vi, phong thủy, văn khấn và bách khoa Việt Nam</p><span class="tn">Thử nghiệm nội bộ, chỉ để tham khảo</span></header>
@@ -20,10 +21,12 @@ ol{padding-left:26px;margin:22px 0;display:grid;gap:14px}h2{font-size:22px;margi
 <div class="nn" id="nn" translate="no"></div>
 <p class="luu"><b>Đang mở trong Zalo hoặc Facebook?</b> Hãy bấm nút menu (••• hoặc ⋮) rồi chọn mở bằng trình duyệt: Safari trên iPhone, Chrome trên Android.</p>
 <div class="seg"><button id="ba" aria-pressed="true">Android</button><button id="bi" aria-pressed="false">iPhone, iPad</button></div>
-<section id="a"><a class="btn" href="tai/Lich-Ta-2.9.apk" download>Tải cho Android</a><p class="nho">Phiên bản 2.9, 0,8 MB, cho Android 8 trở lên.</p>
-<div id="ca"></div>
-<h2>Đã có bản cũ</h2><p>Tải bản mới rồi cài đè. Đừng gỡ bản cũ, vì gỡ app là mất dữ liệu trên máy.</p>
-<h2>Kiểm tra file</h2><p class="nho">SHA-256: e09e1f6f2ad20d23ffa14dd2335689c850a5be6c2f4b4568b94e768a68294c97</p></section>
+<section id="a"><a class="btn nhanh" href="app/?cai=1">Cài nhanh, không cần tải file</a><p class="nho">Giống như trên iPhone. App tự cập nhật, không phải cài lại.</p>
+<div id="cw"></div>
+<h2>Bản đầy đủ, có widget và nhắc việc</h2><p>Phải tải file và cho phép cài từ nguồn ngoài. Chỉ chọn khi bạn cần xem lịch ngay trên màn hình chính hoặc cần thông báo.</p><a class="btn phu" href="tai/Lich-Ta-2.9.1.apk" download>Tải cho Android</a><p class="nho">Phiên bản 2.9.1, 0,8 MB, cho Android 8 trở lên.</p>
+<details><summary>Xem các bước cài file</summary><div id="ca"></div></details>
+<h2>Đã có bản cũ</h2><p>Tải bản mới rồi cài đè. Đừng gỡ bản cũ, vì gỡ app là mất dữ liệu trên máy.</p><p>Đổi từ bản file sang bản cài nhanh: trong bản cũ vào Cài đặt, Sao lưu và khôi phục, xuất bản sao lưu, rồi nhập vào bản mới.</p>
+<h2>Kiểm tra file</h2><p class="nho">SHA-256: f6d20fb2ca01026f7e8d8b6df695f5ff0a3542ab591c7a37068d2a9ab26e099c</p></section>
 <section id="i" hidden><a class="btn" href="app/">Mở Lịch Ta</a><p class="nho">Cần mở bằng Safari, iOS 16.4 trở lên.</p>
 <div id="ci"></div>
 <h2>Để không mất dữ liệu</h2><p>Chỉ nhập thông tin khi đã mở <b>từ biểu tượng ở màn hình chính</b>. Safari, tab riêng tư, Zalo và Facebook giữ dữ liệu riêng hoặc xóa khi thoát.</p><p>Đang phải nhập lại mỗi lần mở? Đừng mở từ link trong Zalo nữa, hãy làm các bước trên rồi luôn mở từ biểu tượng.</p>
@@ -32,11 +35,11 @@ ol{padding-left:26px;margin:22px 0;display:grid;gap:14px}h2{font-size:22px;margi
 </main>
 <footer>Tác giả <b>Due Nguyen</b><br>Nhà sản xuất <b>NGUYEN GIA GROUP</b><br>Hỗ trợ, góp ý: <a href="https://zalo.me/0876887333">Zalo</a> · <a href="https://t.me/+84876887333">Telegram</a> · KakaoTalk, <a href="tel:0876887333">0876 887 333</a></footer>
 <script src="app/ngonngu.js"></script><script src="app/ngonngu1.js"></script><script src="app/ngonngu2.js"></script><script src="app/ngonngu3.js"></script><script src="app/ngonngu4.js"></script><script src="app/minhhoa.js"></script>
-<script>ca.innerHTML=MinhHoa.cai("a");ci.innerHTML=MinhHoa.cai("i");lam.innerHTML=MinhHoa.TOMTAT.map(x=>`<li><b>${x[0]}${x[2]?" (chỉ có trên Android)":""}</b><br>${x[1]}</li>`).join("")</script>
+<script>cw.innerHTML=MinhHoa.cai("w");ca.innerHTML=MinhHoa.cai("a");ci.innerHTML=MinhHoa.cai("i");lam.innerHTML=MinhHoa.TOMTAT.map(x=>`<li><b>${x[0]}${x[2]?" (chỉ có trên Android)":""}</b><br>${x[1]}</li>`).join("")</script>
 <script>
 {const $=i=>document.getElementById(i),ios=/iPhone|iPad|iPod/.test(navigator.platform)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 const chon=i=>{$('a').hidden=i;$('i').hidden=!i;$('ba').setAttribute('aria-pressed',!i);$('bi').setAttribute('aria-pressed',i)};$('ba').onclick=()=>chon(false);$('bi').onclick=()=>chon(true);chon(ios);
 const luu=[...document.querySelectorAll('header,section,.luu,.seg,footer')].map(e=>[e,e.innerHTML]);
-const doi=m=>{const an=[$('a').hidden];NgonNgu.bat('vi');luu.forEach(([e,h])=>{if(e.id!=='nn')e.innerHTML=h});$('ba').onclick=()=>chon(false);$('bi').onclick=()=>chon(true);chon(an[0]);NgonNgu.bat(m);NgonNgu.quet(document.body);document.title=NgonNgu.t('Cài đặt Lịch Ta');$('nn').innerHTML=Object.entries(NgonNgu.TEN).map(([k,t])=>`<button lang="${k}" data-k="${k}" aria-pressed="${k===m}">${t}</button>`).join('')};
+const doi=m=>{const an=[$('a').hidden];NgonNgu.bat('vi');luu.forEach(([e,h])=>{if(e.id!=='nn')e.innerHTML=h});$('ba').onclick=()=>chon(false);$('bi').onclick=()=>chon(true);chon(an[0]);NgonNgu.bat(m);NgonNgu.quet(document.body);document.querySelector('.nhanh').href='app/?cai=1&ng='+m;document.title=NgonNgu.t('Cài đặt Lịch Ta');$('nn').innerHTML=Object.entries(NgonNgu.TEN).map(([k,t])=>`<button lang="${k}" data-k="${k}" aria-pressed="${k===m}">${t}</button>`).join('')};
 $('nn').onclick=e=>{const k=e.target.dataset.k;if(k)doi(k)};const u=new URLSearchParams(location.search).get('ng');doi(Object.hasOwn(NgonNgu.TEN,u||'')?u:NgonNgu.may())}
 </script></body></html>
