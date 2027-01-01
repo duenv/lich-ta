@@ -1,10 +1,11 @@
 {
- "v": "2.9.1",
+ "v": "2.9.2",
  "ngay": "01/01/2027",
  "moi": [
-  "Android cài nhanh từ Chrome, không cần tải file, app tự cập nhật",
-  "Vẫn có bản đầy đủ cho Android với widget và nhắc việc"
+  "Dịch đủ phần luận giải, tư vấn, phong thủy, ngày lễ, cúng lễ sang 5 ngôn ngữ",
+  "Bách khoa có bài tóm tắt theo ngôn ngữ đã chọn",
+  "Widget và thông báo Android theo ngôn ngữ đã chọn"
  ],
- "apk": "tai/Lich-Ta-2.9.1.apk",
- "sha256": "f6d20fb2ca01026f7e8d8b6df695f5ff0a3542ab591c7a37068d2a9ab26e099c"
+ "apk": "tai/Lich-Ta-2.9.2.apk",
+ "sha256": "75543a19f7521ca6ecf88a08dc9fcd3640eabc0cc288fde7d33e4c4f09196c3f"
 }

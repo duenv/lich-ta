@@ -184,15 +184,15 @@ Các năm đến # tuổi|Years up to age #|至#岁各年|#세까지의 해|Ann�
 # tuổi|age #|#岁|#세|# ans|#歳
 Theo lá số|From the chart|按命盘|명반 기준|Selon le thème|命盤より
 Mở lá số|Open chart|打开命盘|명반 열기|Ouvrir le thème|命盤を開く
-Giải hạn|Bad luck|化解|액막이|Malchance|厄除け
+Giải hạn|Bad luck|化解|액막이|Parade|厄除け
 Việc làm|Career|工作|직업|Travail|仕事
-Hướng đi|Direction|方向|방향|Orientation|進路
+Hướng đi|Direction|方向|방향|Voie|進路
 Phòng tránh|Prevention|防范|예방|Prévention|予防
 Việc nên làm trong năm|What to do this year|本年该做的事|올해 할 일|À faire cette année|今年やること
 Ý nghĩa|Meaning|含义|의미|Sens|意味
 Phong tục|Customs|习俗|풍속|Coutumes|風習
 Chuẩn bị|Preparation|准备|준비|Préparatifs|準備
-Truyền thống|Traditional|传统|전통|Traditionnelles|伝統
+Truyền thống|Traditional|传统|전통|Tradition|伝統
 Trong nước|National|国内|국내|Nationales|国内
 Quốc tế|International|国际|국제|Internationales|国際
 Vùng miền|Regional|地方|지역|Régionales|地方

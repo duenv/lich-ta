@@ -4,7 +4,10 @@
 const TEN = { vi: 'Tiếng Việt', en: 'English', zh: '中文', ko: '한국어', fr: 'Français', ja: '日本語' }, MA = Object.keys(TEN), HTML = { zh: 'zh-Hans' };
 let ng = 'vi', I = -1, nho = new Map(), rieng = () => new Set();
 const D = new Map();
-const them = s => s.split('\n').forEach(l => { const a = l.split('|'); if (a.length >= 6) D.set(so(a[0]), a.slice(1)); });
+const dat = (v, g) => { D.set(so(v), g); if (/[^.]\.$/.test(v)) D.set(so(v.slice(0, -1)), g.map(x => x && x.replace(/\s?[.。]$/, ''))); }; // giữ cả bản không có dấu chấm để ghép câu
+const them = s => s.split('\n').forEach(l => { const a = l.split('|'); if (a.length >= 6) dat(a[0], a.slice(1)); });
+// Theo cột: danh sách câu gốc lấy từ dữ liệu, mỗi ngôn ngữ một chuỗi cùng thứ tự, ngăn bằng |
+const cot = (v, ...g) => { const c = g.map(x => x.split('|')); c.forEach((x, i) => { if (x.length !== v.length) NgonNgu.lech.push([MA[i + 1], v.length, x.length, v[0]]); }); v.forEach((k, i) => dat(k, c.map(x => x[i]?.trim()))); };
 // Từ Hán Việt: "việt=hán tự=hangul"; anh, pháp giữ nguyên chữ Việt; trung tự chuyển sang giản thể
 const GT = {}; '機机陽阳陰阴貞贞貪贪門门殺杀軍军祿禄輔辅鳳凤龍龙鈴铃馬马閣阁誥诰貴贵壽寿傷伤權权紅红鸞鸾喪丧弔吊歲岁飛飞將将書书絕绝養养長长臨临帶带遷迁財财僕仆業业爐炉澗涧劍剑楊杨蠟蜡釵钗釧钏燈灯驛驿靂雳頭头樹树無无壯壮羅罗廚厨國国寶宝劉刘氣气禍祸離离貫贯閉闭開开執执滿满處处驚惊蟄蛰穀谷種种雲云馆馆絶绝亙亘華华蓋盖輦辇樓楼畢毕參参張张軫轸歷历見见塵尘對对鶴鹤徵征鎖锁會会蕩荡魚鱼獄狱後后畫画聖圣補补衝冲應应災灾體体爺爷萬万貧贫祿禄兒儿點点覺觉觀观靈灵'.replace(/(.)(.)/gu, (m, a, b) => { GT[a] = b; return ''; });
 const gian = s => [...s].map(c => GT[c] || c).join('');
@@ -59,9 +62,11 @@ const LUAT = [
 ];
 const SO = /^[\d\s.,/:%+−–\-×°()•]*$/;
 function manh(s) { if (SO.test(s)) return dt(s); let x = tra(s); if (x !== null) return x; const thuong = s[0].toUpperCase() + s.slice(1); if (thuong !== s && (x = tra(thuong)) !== null) return I === 0 || I === 3 ? x[0].toLowerCase() + x.slice(1) : x; for (const [r, f] of LUAT) { const m = r.exec(s); if (m) { const y = f(m); if (y) return y; } } return null; }
-function cau(s) { let x = manh(s); if (x !== null) return x; const c = /^(.+?)([.:,])$/s.exec(s); if (c && (x = cau(c[1])) !== null) return x + (c[2] === '.' ? NOI[ng][1].trim() : c[2] === ':' ? NOI[ng][2].trimEnd() : NOI[ng][0].trim());
-  for (const [k, d] of [[1, '. '], [2, ': '], [0, ', ']]) if (s.includes(d)) { // ghép phần dài nhất khớp được, không khớp hết thì giữ nguyên tiếng Việt
-    const p = s.split(d), o = []; let i = 0; while (i < p.length) { let j = p.length, y = null; for (; j > i; j--) { if (i === 0 && j === p.length) continue; const z = p.slice(i, j).join(d); y = d === ', ' ? manh(z) : cau(z); if (y !== null) break; } if (y === null) return null; o.push(y); i = j; } return o.join(NOI[ng][k]).replace(/。。/g, '。'); }
+const nhoC = new Map();
+function cau(s) { if (nhoC.has(s)) return nhoC.get(s); const r = cau0(s); if (nhoC.size > 8000) nhoC.clear(); nhoC.set(s, r); return r; }
+function cau0(s) { let x = manh(s); if (x !== null) return x; const c = /^(.+?)([.:,])$/s.exec(s); if (c && (x = cau(c[1])) !== null) return x + (c[2] === '.' ? NOI[ng][1].trim() : c[2] === ':' ? NOI[ng][2].trimEnd() : NOI[ng][0].trim());
+  ngoai: for (const [k, d] of [[1, '. '], [2, ': '], [0, ', ']]) if (s.includes(d)) { // ghép phần dài nhất khớp được, không khớp hết thì giữ nguyên tiếng Việt
+    const p = s.split(d), o = []; let i = 0; while (i < p.length) { let j = p.length, y = null; for (; j > i; j--) { if (i === 0 && j === p.length) continue; const z = p.slice(i, j).join(d); y = d === ', ' ? manh(z) : cau(z); if (y !== null) break; } if (y === null) continue ngoai; o.push(y); i = j; } return o.join(NOI[ng][k]).replace(/。。/g, '。'); }
   return null; }
 // Trả về bản dịch, hoặc null nếu chưa có
 function dich(s) { if (I < 0) return null; if (nho.has(s)) return nho.get(s); const g = s.replace(/\s+/g, ' ').trim(); let r = null; if (g && !/^[\d\s]+$/.test(g)) { const d = /^([•·(,.;] ?)(.+)$/.exec(g); r = cau(g); if (r === null && d && (r = cau(d[2])) !== null) r = (d[1] === ', ' ? NOI[ng][0] : d[1] === '. ' ? NOI[ng][1] : d[1]) + r; if (r !== null && (I === 0 || I === 3)) r = r.replace(/(^|[^\d.,\/–#])1 (days|months|years|weeks|events|notes|profiles|houses|people|points|emails|jours|ans|personnes|maisons|profils|événements)\b/g, (m, a, b) => a + '1 ' + (b === 'people' ? 'person' : b.slice(0, -1))); if (r === g) r = null; if (r !== null) r = (/^\s/.test(s) ? ' ' : '') + r + (/\s$/.test(s) ? ' ' : ''); } if (nho.size > 6000) nho.clear(); nho.set(s, r); return r; }
@@ -75,7 +80,7 @@ function quet(g) { if (I < 0) return; if (g.nodeType === 3) return chuNut(g); if
   const w = document.createTreeWalker(g, 4), q = []; while (w.nextNode()) q.push(w.currentNode); q.forEach(chuNut); }
 let ob = null;
 const canh = { childList: true, subtree: true, characterData: true };
-function bat(m, nguoi) { ng = MA.includes(m) ? m : 'vi'; I = MA.indexOf(ng) - 1; nho.clear(); if (nguoi) rieng = nguoi; document.documentElement.lang = HTML[ng] || ng; ob?.disconnect(); ob = null; if (I < 0) return; cuaNguoi = rieng(); ob = new MutationObserver(l => { cuaNguoi = rieng(); const xong = new Set(); for (const r of l) { if (r.type === 'characterData') chuNut(r.target); else for (const n of r.addedNodes) if (n.isConnected && !xong.has(n)) { xong.add(n); quet(n); } } ob.takeRecords(); }); ob.observe(document.body, canh); }
+function bat(m, nguoi) { ng = MA.includes(m) ? m : 'vi'; I = MA.indexOf(ng) - 1; nho.clear(); nhoC.clear(); if (nguoi) rieng = nguoi; document.documentElement.lang = HTML[ng] || ng; ob?.disconnect(); ob = null; if (I < 0) return; cuaNguoi = rieng(); ob = new MutationObserver(l => { cuaNguoi = rieng(); const xong = new Set(); for (const r of l) { if (r.type === 'characterData') chuNut(r.target); else for (const n of r.addedNodes) if (n.isConnected && !xong.has(n)) { xong.add(n); quet(n); } } ob.takeRecords(); }); ob.observe(document.body, canh); }
 const may = () => { for (const l of navigator.languages || [navigator.language || '']) { const k = l.slice(0, 2).toLowerCase(); if (MA.includes(k)) return k; } return /* tiếng khác */ 'en'; };
-window.NgonNgu = { TEN, them, han, bat, quet, may, ma: () => ng, t: s => dich(s) ?? s, co: s => dich(s) !== null, D };
+window.NgonNgu = { luat: (r, f) => LUAT.push([r, m => f(m, I, cau)]), TEN, lech: [], cot, them, han, bat, quet, may, ma: () => ng, t: s => dich(s) ?? s, co: s => dich(s) !== null, D };
 })();
