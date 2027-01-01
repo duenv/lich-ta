@@ -1,9 +1,10 @@
 {
- "v": "2.9.4",
+ "v": "3.0",
  "ngay": "01/01/2027",
  "moi": [
-  "Dịch nốt các hộp cập nhật, la bàn, báo lỗi và thông báo ngắn"
+  "Mục mới Nghiên cứu con người với 5 trụ: mệnh lý, chiêm tinh và thần số, tâm lý, hành vi, năng lực",
+  "Báo cáo tổng hợp: điểm mạnh, việc hợp, kế hoạch 90 ngày, câu hỏi phỏng vấn"
  ],
- "apk": "tai/Lich-Ta-2.9.4.apk",
- "sha256": "b3b1a4dc63649786781346c2a5e8337f13570ef990c559f544b6b4f2967e7a30"
+ "apk": "tai/Lich-Ta-3.0.apk",
+ "sha256": "6ff6a0f6ae93c08e6bca414e2f80e66947115cffcdeb970867396c0c8f2b7c30"
 }

@@ -124,6 +124,7 @@ window.MinhHoa.TOMTAT = [
   ['Lịch âm dương đến 2150', 'Xem ngày, tháng, tiết khí, ngày lễ và đổi ngày âm dương.'],
   ['Ngày giờ tốt xấu theo tuổi', 'Chấm điểm riêng theo ngày, tháng, năm, giờ sinh. Chọn ngày cưới, khai trương, động thổ.'],
   ['Tử vi và vận hạn', 'Lá số 111 sao có luận giải, bát tự, vận hạn từng năm.'],
+  ['Nghiên cứu con người', '5 trụ: mệnh lý, chiêm tinh và thần số, tâm lý, hành vi, năng lực. Có báo cáo và kế hoạch rèn luyện.'],
   ['Phong thủy', 'La bàn, xem hướng nhà theo tuổi, tư vấn.'],
   ['Cúng lễ, văn khấn', 'Mâm lễ có tranh, cách làm từng bước, bài khấn cho giỗ, rằm, Tết.'],
   ['Bách khoa Việt Nam', '54 dân tộc, 34 tỉnh thành, danh nhân, chiến thắng lịch sử, ngày truyền thống, 100 doanh nghiệp lớn.'],
